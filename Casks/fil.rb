@@ -1,6 +1,6 @@
 cask "fil" do
-  version "0.7.0"
-  sha256 "703d02c4643f1be19b5f492327b1131b568bdcd5f118250a2ae0c0ba29f7afd6"
+  version "0.7.1"
+  sha256 "91e467f3ccaf266d66e622be1aa29dfa67cd92e0a407eace5d149f33eeb8dff9"
 
   url "https://github.com/productdevbook/fil/releases/download/v#{version}/Fil-#{version}-arm64.zip"
   name "Fil"
